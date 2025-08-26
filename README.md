@@ -1,9 +1,9 @@
-
 # Hotel Management Backend API
 
 This is a backend RESTful API for a Hotel Management System, built with Node.js, Express.js, and MongoDB. It provides endpoints for user authentication, room management, and booking management. There is no frontend included in this project.
 
 ## Features
+
 - User registration and login with JWT authentication
 - Role-based access control (admin, guest)
 - Room CRUD operations (admin only for create, update, delete)
@@ -12,6 +12,7 @@ This is a backend RESTful API for a Hotel Management System, built with Node.js,
 - Prevents double-booking of rooms for overlapping dates
 
 ## Tech Stack
+
 - Node.js
 - Express.js
 - MongoDB & Mongoose
@@ -23,38 +24,42 @@ This is a backend RESTful API for a Hotel Management System, built with Node.js,
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js (v18 or higher recommended)
 - MongoDB database (local or Atlas)
 
 ### Installation
+
 1. Clone the repository:
-	```bash
-	git clone https://github.com/Goldstein1365/hotel-management.git
-	cd hotel-management
-	```
+   ```bash
+   git clone https://github.com/Goldstein1365/hotel-management.git
+   cd hotel-management
+   ```
 2. Install dependencies:
-	```bash
-	npm install
-	```
+   ```bash
+   npm install
+   ```
 3. Create a `.env` file in the root directory and add:
-	```env
-	MONGO_URI=your_mongodb_connection_string
-	PORT=5000
-	JWT_SECRET=your_jwt_secret
-	JWT_EXPIRES_IN=7d
-	```
+   ```env
+   MONGO_URI=your_mongodb_connection_string
+   PORT=5000
+   JWT_SECRET=your_jwt_secret
+   JWT_EXPIRES_IN=7d
+   ```
 4. Start the server:
-	```bash
-	npm run dev
-	```
+   ```bash
+   npm run dev
+   ```
 
 ## API Endpoints
 
 ### Auth
+
 - `POST /api/auth/register` — Register a new user
 - `POST /api/auth/login` — Login and receive a JWT
 
 ### Rooms
+
 - `GET /api/rooms` — List all rooms (with filters)
 - `GET /api/rooms/:id` — Get details of a room
 - `POST /api/rooms` — Create a room (admin only)
@@ -62,6 +67,7 @@ This is a backend RESTful API for a Hotel Management System, built with Node.js,
 - `DELETE /api/rooms/:id` — Delete a room (admin only)
 
 ### Bookings
+
 - `POST /api/bookings` — Create a booking (guest only)
 - `GET /api/bookings/mine` — Get your bookings
 - `GET /api/bookings` — Get all bookings (admin only)
@@ -96,7 +102,9 @@ hotel-management/
 ```
 
 ## License
+
 This project is licensed under the ISC License.
 
 ## Author
+
 Goldstein1365
